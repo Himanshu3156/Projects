@@ -44,16 +44,7 @@ cd imagify
    ```bash
    npm install
    ```
-3. Create a `.env` file in the `server` folder and add:
-   ```env
-   PORT=4000
-   MONGODB_URI=your_mongodb_uri
-   JWT_SECRET=your_jwt_secret
-   CLIPDROP_API=your_clipdrop_api_key
-   RAZORPAY_KEY_ID=your_razorpay_key_id
-   RAZORPAY_KEY_SECRET=your_razorpay_key_secret
-   CURRENCY=INR
-   ```
+3. Create a `.env` file in the `server` folder and add the required environment variables (see `.env.example` or documentation for details).
 4. Start the server:
    ```bash
    npm run server
@@ -70,7 +61,7 @@ cd imagify
    ```
 3. Create a `.env` file in the `client` folder and add:
    ```env
-   VITE_BACKEND_URL=http://localhost:4000
+   VITE_BACKEND_URL=your_backend_url
    ```
 4. Start the frontend:
    ```bash
